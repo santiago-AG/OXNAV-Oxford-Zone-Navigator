@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+.packages
+.pub-cache/
+
+android/.gradle
+android/local.properties
+
+ios/Runner/GeneratedPluginRegistrant.*
+
+.vscode/
+.idea/
+*.iml
